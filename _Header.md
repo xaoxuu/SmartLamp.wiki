@@ -1,1 +1,0 @@
-[![](https://github.com/TitanStudio/SmartLamp/raw/master/resources/icons/header.png)](https://xaoxuu.com/smartlamp)
